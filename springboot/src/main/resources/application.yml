@@ -1,0 +1,22 @@
+server:
+  port: 8081
+spring:
+  data:
+    redis:
+      host: localhost
+      port: 6379
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/library-management?serverTimezone=GMT%2b8
+    username: root
+    password: 18105157837sh
+llm:
+  api-key: sk-306eb301b0e44306a71b8008772b310a
+
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    map-underscore-to-camel-case: true #开启数据库字段下划线转驼峰
+
+
