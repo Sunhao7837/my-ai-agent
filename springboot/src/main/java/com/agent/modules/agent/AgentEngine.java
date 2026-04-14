@@ -25,12 +25,12 @@ public class AgentEngine {
 
         // 2. 天气 → 固定正常回答
         else if (message.contains("天气")) {
-            reply = "当前地区：北京\n天气：阴天 16℃（AI 无法获取实时天气）";
+            reply = "抱歉，AI 无法获取实时天气";
         }
 
         // 3. 计算 → 只返回数字
         else if (message.contains("+") || message.contains("-") || message.contains("*") || message.contains("/")) {
-            reply = llmService.chat(message + "     只返回数字结果，不要其他内容");
+            reply = llmService.chat(message + "只返回数字结果，不要其他内容");
         }
 
         // 4. 普通聊天 → 正常对话
